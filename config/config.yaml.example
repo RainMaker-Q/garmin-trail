@@ -1,0 +1,35 @@
+# Garmin Connect 账号配置 (复制此文件为 config.yaml 并填入你的信息)
+garmin:
+  email: "your-email@example.com"
+  password: "your-password"
+  # 中国版佳明账号请设置为 true (使用 garmin.cn 服务器)
+  china: false
+  # 是否保存 token 避免频繁登录
+  save_token: true
+  token_dir: "data/tokens"
+
+# 数据同步配置
+sync:
+  # 默认同步最近多少天的数据
+  days: 30
+  # 本地缓存目录
+  cache_dir: "data/cache"
+
+# 分析配置
+analysis:
+  # 心率区间 (基于最大心率百分比)
+  heart_rate_zones:
+    zone1: [50, 60]  # 热身区
+    zone2: [60, 70]  # 燃脂区
+    zone3: [70, 80]  # 有氧区
+    zone4: [80, 90]  # 无氧区
+    zone5: [90, 100] # 极限区
+  # 最大心率 (用于计算心率区间)
+  max_heart_rate: 220
+
+# 输出配置
+output:
+  # 报告输出目录
+  report_dir: "output"
+  # 是否生成图表
+  generate_charts: true
